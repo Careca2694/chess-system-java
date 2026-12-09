@@ -57,6 +57,18 @@ public class UI {
 		System.out.println();
 		System.out.println("Turn : " + chessMatch.getTurn());
 		System.out.println("Waiting player : " + chessMatch.getCurrentPlayer());
+
+		if(!chessMatch.getCheckMate()){
+			System.out.println("esperando o jogador: " + chessMatch.getCurrentPlayer());
+			if(chessMatch.getCheck()){
+			System.out.println("Esta em check");
+		}
+		}else{
+			System.out.println("CHECKMATE!");
+			System.out.println("Vencendor: " + chessMatch.getCurrentPlayer());
+		}
+
+		
 	}
 
 	public static void printBoard(ChessPiece[][] pieces){
